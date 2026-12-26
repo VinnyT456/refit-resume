@@ -20,6 +20,9 @@ jobs:
           - { name: macos-intel, runner: macos-15-intel, bundles: dmg, files: "dmg/*.dmg" }
           - { name: windows-x64, runner: windows-latest, bundles: nsis, files: "nsis/*.exe" }
     runs-on: ${{ matrix.runner }}
+    env:
+      # uv's own Python is built to run on other computers; the runner's Python is not.
+      UV_PYTHON_PREFERENCE: only-managed
     defaults:
       run:
         shell: bash
@@ -38,6 +41,14 @@ jobs:
           cache: npm
           cache-dependency-path: frontend/package-lock.json
       - uses: astral-sh/setup-uv@v7
+
+      # No ready-made cryptography for Intel Macs: it is compiled here, so put OpenSSL inside it.
+      # Linked dynamically, PyInstaller can pair it with a different OpenSSL and it won't load.
+      - name: Link OpenSSL statically (Intel Mac)
+        if: matrix.name == 'macos-intel'
+        run: |
+          echo "OPENSSL_STATIC=1" >> "$GITHUB_ENV"
+          echo "OPENSSL_DIR=$(brew --prefix openssl@3)" >> "$GITHUB_ENV"
 
       - name: Package the backend and Tectonic
         working-directory: backend
