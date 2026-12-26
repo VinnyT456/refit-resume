@@ -10,7 +10,7 @@ It runs on your computer. There is no AI, no account and no cloud.
 
 ## Download
 
-Installers are on the [Releases page](https://github.com/VinnyT456/refit-resume/releases), once the first release is published.
+Get the latest installer from the [Releases page](https://github.com/VinnyT456/refit-resume/releases). Early versions are marked **Pre-release**.
 
 | Your computer | File |
 |---|---|
