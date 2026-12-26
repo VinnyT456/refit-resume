@@ -40,6 +40,8 @@ jobs:
       - uses: astral-sh/setup-uv@v7
 
       - name: Package the backend and Tectonic
+        env:
+          OPENSSL_STATIC: ${{ matrix.name == 'macos-intel' && '1' || '' }}
         working-directory: backend
         run: |
           uv sync --frozen
