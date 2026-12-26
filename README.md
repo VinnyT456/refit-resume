@@ -15,7 +15,7 @@ Installers are on the [Releases page](https://github.com/VinnyT456/refit-resume/
 | Your computer | File |
 |---|---|
 | Mac with Apple Silicon (M1 or newer) | `.dmg` ending in `aarch64` |
-| Mac with an Intel chip | `.dmg` ending in `x64` |
+| Mac with an Intel chip (new, not yet tried by hand) | `.dmg` ending in `x64` |
 | Windows 64-bit (new, not yet tried by hand) | `-setup.exe` |
 
 **The first preview needs an internet connection**, because Refit downloads the LaTeX packages it needs. They are kept for next time.
