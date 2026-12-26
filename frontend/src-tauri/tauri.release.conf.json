@@ -1,0 +1,6 @@
+{
+  "bundle": {
+    "resources": { "sidecar/": "backend/" },
+    "macOS": { "signingIdentity": "-" }
+  }
+}
