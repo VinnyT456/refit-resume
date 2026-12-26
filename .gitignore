@@ -5,6 +5,11 @@
 __pycache__/
 .pytest_cache/
 
+# Release packaging
+backend/build/
+backend/dist/
+frontend/src-tauri/sidecar/
+
 # Personal data and local settings
 *.db
 *.sqlite*

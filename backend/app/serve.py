@@ -23,10 +23,14 @@ def _taken(port: int) -> bool:
         return s.connect_ex(("127.0.0.1", port)) == 0
 
 
-if __name__ == "__main__":
+def main() -> None:
     threading.Thread(target=_leave_with_the_app, daemon=True).start()
     port = int(os.environ.get("RESUME_PORT", 8756))
     # Someone else may have it: the last launch still closing, or dev.sh. Take over when they let go.
     while _taken(port):
         time.sleep(0.3)
     uvicorn.run(app, host="127.0.0.1", port=port)
+
+
+if __name__ == "__main__":
+    main()
