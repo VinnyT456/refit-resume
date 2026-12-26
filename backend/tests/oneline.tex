@@ -1,0 +1,21 @@
+% Single-line entry headings, with job titles bold at the same size as the section headings.
+\documentclass[11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{enumitem}
+\setlength{\parindent}{0pt}
+\newcommand{\head}[1]{\medskip\textbf{#1}\par}
+\begin{document}
+{\bfseries\Huge Sam Lee}\par sam@x.io | github.com/sam\par
+\head{Experience}
+\textbf{Software Engineer, Acme Corp, Jan 2020 - Present}\par
+\begin{itemize}\item Did a thing\end{itemize}
+\textbf{Globex — Developer (2018 – 2019)}\par
+\begin{itemize}\item Did another\end{itemize}
+\textbf{Analyst — Initech — 2016}\par
+\begin{itemize}\item Did one more\end{itemize}
+\head{Education}
+MIT \hfill 2014 -- 2018\par
+BSc Physics\par
+\head{Skills}
+Python, Go, SQL\par
+\end{document}

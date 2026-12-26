@@ -1,0 +1,49 @@
+% A differently laid out resume for the import tests. Build: tectonic tests/other.tex
+\documentclass[11pt]{article}
+\usepackage[empty]{fullpage}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\newcommand{\head}[1]{\vspace{8pt}{\bfseries\large\MakeUppercase{#1}}\vspace{2pt}\par}
+\setlist[itemize]{label=--, leftmargin=1.5em, nosep}
+\begin{document}
+{\bfseries\Huge Priya Raman}\par
+Austin, TX $\cdot$ priya.raman@example.com $\cdot$ (512) 555-0147 $\cdot$ \href{https://priya.example.dev}{Portfolio}\par
+
+\head{Profile}
+Backend developer with six years of experience building payment systems, internal tooling and data pipelines for small teams that ship every week.\par
+
+\head{Work History}
+\textbf{Northwind Labs}, Denver, CO \hfill 03/2019 - 01/2021\par
+\textit{Senior Software Engineer}\par
+\begin{itemize}
+\item Rebuilt the billing service in Go, cutting the monthly invoice run from nine hours to under forty minutes while keeping every historical total identical
+\item Mentored three junior developers
+\end{itemize}
+\vspace{4pt}
+\textbf{Contoso Inc.} \hfill 06/2016 - 02/2019\par
+\textit{Data Analyst} \hfill \textit{Remote}\par
+\begin{itemize}
+\item Automated weekly reporting with Python
+\end{itemize}
+
+\head{Selected Projects}
+\textbf{Ledgerline} (Rust, SQLite) \hfill 2023\par
+\begin{itemize}
+\item Command line bookkeeping tool with \href{https://example.com/docs}{full documentation}
+\end{itemize}
+
+\head{Schooling and Training}
+\textbf{University of Texas at Austin} \hfill Austin, TX\par
+B.S. in Mathematics, GPA 3.8 \hfill May 2016\par
+
+\head{Core Competencies}
+Languages: Go, Rust, Python, SQL\par
+Tools: Docker, Terraform, Grafana\par
+
+\head{Awards}
+\begin{itemize}
+\item Hackathon winner, 2018
+\item Dean's list, 2014 and 2015
+\end{itemize}
+\end{document}
